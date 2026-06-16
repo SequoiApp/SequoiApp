@@ -14,8 +14,6 @@ Elle combine :
 
 -   Des scripts R (via `Rsequoia2`) pour automatiser les traitements de données SIG ;
 
--   Une appli web (via `Wsequoia2`) pour utiliser `Rsequoia2` depuis une appli web ;
-
 -   QGIS (via `Qsequoia2`) pour visualiser et produire des cartes professionnelles.
 
 ## ⚙️ Nos outils
@@ -30,23 +28,6 @@ Un package R orienté traitement et analyse de données forestières.
 
 -   Gestion de bases de données forestières.
 
-### Wsequoia2
-
-Une aplication web pour facioliter l'utilsation de Rsequoia2
-
-### Qsequoia2 ###
-
-Un plugin QGIS qui complète Rsequoia2 avec des fonctionnalités SIG avancées.
-
--   Automatisation de la création de cartes et de composeurs,
-
--   Intégration de serveurs WMS,
-
--   Gestion de répertoires et fichiers normés,
-
--   Paramétrage de projets QGIS et formulaires.
-
- 
 
 **Bref :** Rsequoia2 fait la cuisine derrière les données, Qsequoia2 les transforme en cartes prêtes à l’usage !
 
