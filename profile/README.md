@@ -2,7 +2,7 @@
 
 **SequoiApp** est une plateforme open-source qui centralise les outils Sequoia pour la cartographie et la gestion forestière.
 
-Elle regroupe trois projets complémentaires : **Rsequoia2**, **Wsequoia2** et **Qsequoia2**.
+Elle regroupe deux projets complémentaires : **Rsequoia2** et **Qsequoia2**.
 
 ## 🌲 Kesako ?
 
